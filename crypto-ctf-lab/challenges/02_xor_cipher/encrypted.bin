@@ -1,0 +1,2 @@
+# Raw bytes stored in binary file
+bytes([29, 7, 12, 12, 3])

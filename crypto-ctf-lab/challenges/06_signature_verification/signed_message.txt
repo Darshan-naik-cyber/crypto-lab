@@ -1,0 +1,2 @@
+Message: Transfer 5000 to Bob
+SHA256: 0f0d0c6d2a7d4b6e3b9c4aef1c8f7b2d6e0a9d9b4f3c1a2e7f6b8d1c2a3e4f5
